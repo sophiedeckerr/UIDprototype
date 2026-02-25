@@ -8,57 +8,57 @@
     <title>Homepage</title>
 </head>
 
-<body>
+<body margin="0" padding="0">
     <header>
 
         <img src="wordlogo.png" alt="Paradigm Pet Professionals logo" class="title" width="400" style="display: block; margin: 0 auto;">
 
         <h2 class="subtitle">Evidence-based pet care advice for every pet lover</h2>
 
-        <nav>
-            <ul style="list-style-type: none; display: flex; justify-content: center; background-color: #003b6d; padding: 10px;">
-                <li><a href="index.html">Home</a></li>
+        <nav id="header-nav">
+            <ul>
+                <li class="main-nav left"><a href="index.html" style="background-color: #676767;">Home</a></li>
 
-                <div class="dropdown">
-                    <li class="main-nav"><a href="dogs.html">Dogs</a></li>
+                <li class="dropdown main-nav left">
+                    <a href="dogs.html">Dogs</a>
                     <ul class="sub-nav">
-                        <li><a href="#diet">Diet & Exercise</a></li>
-                        <li><a href="#grooming">Grooming & Handling</a></li>
-                        <li><a href="#vaccinations">Vaccinations & Medications</a></li>
+                        <li><a href="#diet">Diet &amp; Exercise</a></li>
+                        <li><a href="#grooming">Grooming &amp; Handling</a></li>
+                        <li><a href="#vaccinations">Vaccinations &amp; Medications</a></li>
                     </ul>
-                </div>
+                </li>
 
-                <div class="dropdown">
-                    <li class="main-nav"><a href="cats.html">Cats</a></li>
+                <li class="dropdown main-nav left">
+                    <a href="cats.html">Cats</a>
                     <ul class="sub-nav">
                         <li><a href="#zero">Zero to four weeks</a></li>
                         <li><a href="#fourweeks">Four weeks to one year</a></li>
                         <li><a href="#oneyear">One year to seven years</a></li>
                         <li><a href="#sevenyears">Seven years and older</a></li>
                     </ul>
-                </div>
+                </li>
 
-                <div class="dropdown">
-                    <li class="main-nav"><a href="fish.html">Fish</a></li>
+                <li class="dropdown main-nav left">
+                    <a href="fish.html">Fish</a>
                     <ul class="sub-nav">
                         <li><a href="#freshwater">Freshwater fish</a></li>
                         <li><a href="#saltwater">Saltwater fish</a></li>
                     </ul>
-                </div>
+                </li>
 
-                <li><a href="consultation.html">Schedule a consultation</a></li>
+                <li class="main-nav left" id="consultation"><a href="consultation.html">Schedule a consultation</a></li>
 
-                <li>
-                    <form action="/search" method="get" class="main_nav right">
+                <li class="right">
+                    <form action="/search" method="get" class="search-form">
+                        <input type="text" id="search" name="search" placeholder="Find Something..." />
                         <button type="submit">Search</button>
-                        <input type="text" id="search" name="search" placeholder="Find Something...">
                     </form>
                 </li>
             </ul>
         </nav>
     </header>
 
-    <main style="padding: 20px; max-width: 800px; margin: 0 auto; border: 2px dotted #669ccc; border-radius: 5px; background-color: #f9f9f9;">
+    <main>
         <section id="introduction">
             <h2>
                 Pets are nature's gift to humanity. It has been scientifically proven that opening our homes and hearts to a pet increases our longevity and improves our overall quality of life as well as the lives of our pets.
@@ -80,7 +80,9 @@
             <p>
                 We will work with you and provide tailored evidence-based pet care to ensure lifelong health and wellness of your new companion.
                 <br>
+                <br>
                 <strong>Click below to learn more about some common pets</strong>
+                <br>
             </p>
 
             <nav>
