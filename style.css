@@ -1,0 +1,11 @@
+.sub_nav {
+    position: absolute;
+    display: none;
+    background-color: #bdbdbd;
+    padding: 0.5em;
+}
+
+.main_nav:hover+.sub_nav,
+.sub_nav:hover {
+    display: block;
+}
