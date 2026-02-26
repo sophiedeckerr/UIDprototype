@@ -57,3 +57,39 @@
             </ul>
         </nav>
     </header>
+    <main>
+        <p>Please fill out the form below to schedule a consultation with our team.</p>
+        <form action="submit_form.php" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="time_zone">Time Zone:</label>
+            <select id="time_zone" name="time_zone" required>
+                <option value="pst">Pacific Standard Time (PST)</option>
+                <option value="mst">Mountain Standard Time (MST)</option>
+                <option value="cst">Central Standard Time (CST)</option>
+                <option value="est">Eastern Standard Time (EST)</option>
+            </select>
+            <p>Now for some information on your pet:</p>
+
+            <label for="pet_name">Pet's Name:</label>
+            <input type="text" id="pet_name" name="pet_name" required>
+
+            <label for="pet_type">Pet Type:</label>
+            <input type="text" id="pet_type" name="pet_type" required>
+
+            <label for="pet_age">Pet Age:</label>
+            <input type="number" id="pet_age" name="pet_age" required>
+
+            <input type="submit" value="Schedule Consultation">
+        </form>
+    </main>
+    <footer>
+        <img src="imagelogo.png" alt="Paradigm Pet Professionals logo">
+    </footer>
+</body>
+
+</html>

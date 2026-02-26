@@ -136,6 +136,16 @@ header li {
     margin-bottom: 20px;
 }
 
+h1 {
+    font-family: 'baskerville oldface', serif;
+    color: #003b6d;
+    margin: auto;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 3em;
+}
+
 tr img {
     width: 100%;
     height: auto;
